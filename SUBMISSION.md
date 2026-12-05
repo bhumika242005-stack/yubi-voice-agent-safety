@@ -1,12 +1,11 @@
 # Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** Bhumika Srivastava
-**Institution & Roll Identifier:** Submitted via campus coordinator portal
-**GitHub Repository Link:** https://github.com/bhumika242005-stack/yubi-voice-agent-safety
-**Target Commit Hash:** a96e8c3b3c65bf29f292c7d94de2d8f117f05af5
+- **Candidate Name:** Bhumika Srivastava
+- **Institution & Roll Identifier:** Submitted via campus coordinator portal
+- **GitHub Repository Link:** https://github.com/bhumika242005-stack/yubi-voice-agent-safety
+- **Target Commit Hash:** a96e8c3b3c65bf29f292c7d94de2d8f117f05af5
 
 ---
-
 ## 1. Problem Definition
 
 Autonomous AI voice agents handling 100,000 daily financial calls (~600k+ turns/day) pose regulatory, financial, and security risks: omitted AI/recording disclosures, contacting opted-out users, leaking PCI/PII, hallucinating settlement amounts/APRs/fees outside CRM truth, executing unconfirmed irreversible tools, violating barge-in SLAs, and prompt-injection hijacks. A production framework must verify 100% of calls deterministically with active tool blocking while detecting canary regressions statistically.
