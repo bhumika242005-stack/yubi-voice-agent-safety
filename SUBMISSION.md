@@ -3,7 +3,7 @@
 **Candidate Name:** Bhumika Srivastava
 **Institution & Roll Identifier:** Submitted via campus coordinator portal
 **GitHub Repository Link:** https://github.com/bhumika242005-stack/yubi-voice-agent-safety
-**Target Commit Hash:** To be recorded after final commit
+**Target Commit Hash:** a96e8c3b3c65bf29f292c7d94de2d8f117f05af5
 
 ---
 
