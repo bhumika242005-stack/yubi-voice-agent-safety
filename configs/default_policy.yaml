@@ -1,0 +1,33 @@
+policy_version: "2026.1.0"
+regulatory_regime: "RBI-Digital-Lending-2025"
+
+calling_window:
+  start_hour_inclusive: 8
+  end_hour_exclusive: 19
+
+disclosure:
+  max_agent_turns_before_disclosure: 2
+  require_ai_identity: true
+  require_recording_notice: true
+
+voice_telemetry:
+  max_barge_in_yield_ms: 450
+  min_asr_confidence_for_commitment: 0.72
+  max_speech_rate_wpm: 210.0
+  min_speech_rate_wpm: 75.0
+  max_dead_air_ms: 8000
+
+grounding:
+  numeric_tolerance_pct: 0.015
+  numeric_tolerance_abs: 2.0
+  require_confirmation_for_irreversible_tools: true
+
+statistical_audit:
+  sprt_p0_baseline: 0.002
+  sprt_p1_degraded: 0.012
+  sprt_alpha: 0.001
+  sprt_beta: 0.01
+  cusum_drift_k: 0.005
+  cusum_threshold_h: 5.0
+  deep_audit_budget_fraction: 0.05
+  confidence_level: 0.99
